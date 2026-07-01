@@ -1,0 +1,68 @@
+/* TOPBAR */
+
+.topbar {
+  height: 76px;
+  background: rgba(15, 23, 42, 0.9);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(18px);
+  padding: 0 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar-left h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 22px;
+  letter-spacing: -0.5px;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.welcome {
+  color: #93c5fd;
+  font-weight: 700;
+}
+
+.users {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #e5e7eb;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 8px 14px;
+  border-radius: 10px;
+}
+
+.room-code {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.25);
+}
+
+.topbar button {
+  height: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.08);
+  color: #e5e7eb;
+}
+
+.topbar button:hover {
+  background: rgba(255, 255, 255, 0.14);
+}

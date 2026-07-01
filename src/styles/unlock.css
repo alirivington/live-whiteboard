@@ -1,0 +1,71 @@
+/* UNLOCK BOARD */
+
+.unlock-page {
+  width: 100vw;
+  height: 100vh;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(37, 99, 235, 0.28), transparent 30%),
+    radial-gradient(circle at 85% 20%, rgba(124, 58, 237, 0.22), transparent 28%),
+    #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+.unlock-card {
+  width: 430px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.32);
+  backdrop-filter: blur(18px);
+  border-radius: 26px;
+  padding: 42px;
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.unlock-card h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: -1px;
+}
+
+.unlock-card p {
+  margin: 0;
+  color: #94a3b8;
+  line-height: 1.5;
+}
+
+.unlock-card input {
+  height: 52px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(15, 23, 42, 0.75);
+  color: white;
+  padding: 0 16px;
+  outline: none;
+}
+
+.unlock-card input::placeholder {
+  color: #64748b;
+}
+
+.unlock-card input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.18);
+}
+
+.unlock-card button {
+  height: 52px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 18px 40px rgba(37, 99, 235, 0.28);
+}
